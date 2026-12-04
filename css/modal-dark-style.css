@@ -1,0 +1,248 @@
+/* Force dark theme for the media modal */
+
+.media-modal {
+  background-color: #1d2327 !important;
+  color: #f0f0f1 !important;
+}
+
+.media-frame {
+  background-color: #2c3338 !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal * {
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-frame-title,
+.media-modal .media-frame-content,
+.media-modal .media-frame-toolbar {
+  background-color: #1d2327 !important;
+  border-color: #2c3338 !important;
+}
+
+.media-modal .media-toolbar,
+.media-modal .media-toolbar-secondary {
+  background-color: #2c3338 !important;
+  border-color: #2c3338 !important;
+}
+
+.media-modal .attachment {
+  background-color: #2c3338 !important;
+  border-color: #3c434a !important;
+}
+
+.media-modal .attachment:hover {
+  background-color: #3c434a !important;
+}
+
+.media-modal .attachment:focus {
+  /* box-shadow: 0 0 0 2px #72aee6 !important; */
+}
+
+/* Style for the media frame router (top navigation bar) */
+.media-modal .media-frame-router {
+  background-color: #2c3338 !important;
+  border-bottom-color: #3c434a !important;
+}
+
+.media-modal .media-router button {
+  color: #f0f0f1 !important;
+  background-color: transparent !important;
+  border-bottom-color: transparent !important;
+}
+
+.media-modal .media-router button:hover {
+  color: #72aee6 !important;
+  background-color: transparent !important;
+}
+
+.media-modal .media-router button.active {
+  color: #72aee6 !important;
+  border-bottom-color: #72aee6 !important;
+}
+
+.media-modal .media-router button:focus {
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+/* Style for the media sidebar */
+.media-modal .media-sidebar {
+  background-color: #2c3338 !important;
+  border-left-color: #3c434a !important;
+}
+
+.media-modal .media-sidebar .attachment-details {
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-sidebar .attachment-details label {
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-sidebar .attachment-details input,
+.media-modal .media-sidebar .attachment-details textarea {
+  background-color: #1d2327 !important;
+  border-color: #3c434a !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-sidebar .attachment-details input:focus,
+.media-modal .media-sidebar .attachment-details textarea:focus {
+  border-color: #72aee6 !important;
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+.media-modal .media-sidebar .attachment-info {
+  color: #f0f0f1 !important;
+  border-top-color: #3c434a !important;
+}
+
+.media-modal .media-sidebar .attachment-info .details {
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-sidebar .attachment-info .filename {
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-sidebar .attachment-info .uploaded {
+  color: #a7aaad !important;
+}
+
+.media-modal .media-sidebar .attachment-info .file-size {
+  color: #a7aaad !important;
+}
+
+.media-modal .media-sidebar .attachment-info .dimensions {
+  color: #a7aaad !important;
+}
+
+/* Style for buttons in the media modal */
+.media-modal button {
+  background-color: #2c3338 !important;
+  border-color: #3c434a !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal button:hover {
+  background-color: #3c434a !important;
+  border-color: #4d555c !important;
+}
+
+.media-modal button:focus {
+  border-color: #72aee6 !important;
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+.media-modal button.button-primary {
+  background-color: #2271b1 !important;
+  border-color: #2271b1 !important;
+  color: #ffffff !important;
+}
+
+.media-modal button.button-primary:hover {
+  background-color: #135e96 !important;
+  border-color: #135e96 !important;
+}
+
+.media-modal button.button-primary:focus {
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+/* Style for input fields in the media modal */
+.media-modal input[type="text"],
+.media-modal input[type="search"],
+.media-modal input[type="number"],
+.media-modal input[type="url"],
+.media-modal input[type="password"],
+.media-modal input[type="email"] {
+  background-color: #1d2327 !important;
+  border-color: #3c434a !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal input[type="text"]:focus,
+.media-modal input[type="search"]:focus,
+.media-modal input[type="number"]:focus,
+.media-modal input[type="url"]:focus,
+.media-modal input[type="password"]:focus,
+.media-modal input[type="email"]:focus {
+  border-color: #72aee6 !important;
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+/* Style for select dropdowns in the media modal */
+.media-modal select {
+  background-color: #1d2327 !important;
+  border-color: #3c434a !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal select:focus {
+  border-color: #72aee6 !important;
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+/* Style for checkboxes and radio buttons in the media modal */
+.media-modal input[type="checkbox"],
+.media-modal input[type="radio"] {
+  background-color: #1d2327 !important;
+  border-color: #3c434a !important;
+}
+
+.media-modal input[type="checkbox"]:checked::before,
+.media-modal input[type="radio"]:checked::before {
+  color: #72aee6 !important;
+}
+
+/* Style for the search input in the media modal */
+.media-modal .media-frame-content .search-form input[type="search"] {
+  background-color: #1d2327 !important;
+  border-color: #3c434a !important;
+  color: #f0f0f1 !important;
+}
+
+.media-modal .media-frame-content .search-form input[type="search"]:focus {
+  border-color: #72aee6 !important;
+  box-shadow: 0 0 0 1px #72aee6 !important;
+}
+
+/* Style for the "Delete Permanently" button */
+.media-modal .delete-attachment {
+  color: #dc3232 !important;
+}
+
+.media-modal .delete-attachment:hover {
+  color: #ff6b6b !important;
+}
+
+/* Style for the "Copy URL" button */
+.media-modal .copy-attachment-url {
+  color: #72aee6 !important;
+}
+
+.media-modal .copy-attachment-url:hover {
+  color: #96c8f2 !important;
+}
+
+/* Style for disabled buttons in the media modal */
+.media-modal button:disabled,
+.media-modal button[disabled],
+.media-modal button.button-primary:disabled,
+.media-modal button.button-primary[disabled] {
+  background-color: #3c434a !important;
+  border-color: #3c434a !important;
+  color: #a7aaad !important;
+  cursor: not-allowed !important;
+  opacity: 0.7 !important;
+}
+
+.media-modal button:disabled:hover,
+.media-modal button[disabled]:hover,
+.media-modal button.button-primary:disabled:hover,
+.media-modal button.button-primary[disabled]:hover {
+  background-color: #3c434a !important;
+  border-color: #3c434a !important;
+  color: #a7aaad !important;
+}

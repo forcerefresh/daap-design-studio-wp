@@ -1,0 +1,13 @@
+{
+  "name": "daap-design-studio",
+  "version": "1.0.0",
+  "author": "ForcereFresh Team<contact@forcerefresh.io>",
+  "license": "GPLv2",
+  "scripts": {
+    "create-release": "node create-release.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "fs-extra": "^11.3.0"
+  }
+}

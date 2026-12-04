@@ -1,0 +1,5 @@
+/js/dist
+/daap
+/node_modules
+.DS_Store
+settings.json
