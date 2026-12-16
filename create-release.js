@@ -9,6 +9,8 @@ const { copy, remove } = require("fs-extra");
 // Configuration
 const SOURCE_REPO = "git@github.com:forcerefresh/daap.git";
 const SOURCE_REPO_DIR = "daap";
+const WP_INTEGRATION_REPO = "git@github.com:forcerefresh/daap-wp-integration.git";
+const WP_INTEGRATION_DIR = "integration/wp";
 
 const FILES_TO_ZIP = [
   { from: "assets", to: "daap-design-studio/assets" },
@@ -43,33 +45,28 @@ async function main() {
     console.log("Delete daap directory...");
     await remove("daap");
 
-    // 1. Clone repo (skip if already exists)
-    if (!fs.existsSync(SOURCE_REPO_DIR)) {
-      console.log(`Cloning repository...`);
-      await exec(`git clone ${SOURCE_REPO} ${SOURCE_REPO_DIR}`);
-    } else {
-      // console.log(`Repo exists. Pulling repository...`);
-    }
+    // 1. Clone daap repo
+    console.log(`Cloning daap repository...`);
+    await exec(`git clone ${SOURCE_REPO} ${SOURCE_REPO_DIR}`);
 
-    // 2. Change directory
+    // 2. Change directory and checkout release branch
     process.chdir(SOURCE_REPO_DIR);
 
-    console.log(`Switch main and pull...`);
-
-    await exec(`git switch main`);
-    await exec(`git pull`);
-
-    // 3. Checkout release branch
     console.log(`Checking out ${releaseBranch}...`);
-    await exec(`git checkout -b ${releaseBranch}`);
+    await exec(`git fetch origin ${releaseBranch}`);
+    await exec(`git checkout ${releaseBranch}`);
+
+    // 3. Clone wp integration into integration/wp/
+    console.log(`Cloning daap-wp-integration...`);
+    await exec(`git clone ${WP_INTEGRATION_REPO} ${WP_INTEGRATION_DIR}`);
 
     // 4. Install dependencies and build
     console.log("Installing dependencies and building...");
     await exec("yarn cache clean");
     await exec("rm -rf node_modules yarn.lock package-lock.json");
 
-    await exec("yarn install --force");
-    await exec("yarn build:app:wp");
+    await exec("yarn install --force --ignore-engines");
+    await exec("NODE_OPTIONS=--max-old-space-size=4096 node_modules/.bin/vite build --config integration/wp/vite.config.ts");
 
     // 5. Copy daap/dist files to js directory
     process.chdir("..");
